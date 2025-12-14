@@ -1,6 +1,7 @@
-# Express + React — CRUD Operation
+# NestJS + React — CRUD Operation
 
 Basic CRUD operation with NestJS, React and PostgreSQL.
+Alternate of previous express and react crud https://github.com/shohag-cse-knu/express-react-crud-app.git
 ## Project Details
 
 - **GitHub Repository**: [https://github.com/shohag-cse-knu/nestjs-react-crud-app.git](https://github.com/shohag-cse-knu/nestjs-react-crud-app.git)
